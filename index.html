@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Giovana Tolentino Teixeira · Formatura 2026</title>
+  <meta name="description" content="Convite de formatura de Giovana Tolentino Teixeira.">
+  <meta name="theme-color" content="#072246">
+  <meta name="color-scheme" content="only light">
+  <meta property="og:title" content="Giovana Tolentino Teixeira · Formatura 2026">
+  <meta property="og:description" content="Venha celebrar esta conquista comigo.">
+  <meta property="og:image" content="assets/fotos/capa.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23072246'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' text-anchor='middle' fill='%23f3f5f9'%3EGT%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/abertura.js" defer></script></head>
+<body class="is-gated">
+
+  <!-- ============================================ ABERTURA -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Convite de formatura">
+    <!-- etapa 2: carta (fica por baixo do envelope) -->
+    <div class="ltr" id="ltr">
+      <div class="ltr__stage">
+        <article class="ltr__card" id="ltrCard"></article>
+        <div class="ltr__pocket-wrap" aria-hidden="true"><div class="ltr__pocket"></div></div>
+        <div class="ltr__seal" id="ltrSeal" aria-hidden="true"></div>
+        <button class="ltr__go" id="ltrGo" type="button"></button>
+      </div>
+    </div>
+    <!-- etapa 1: envelope fechado -->
+    <div class="env" id="env">
+      <div class="env__sky" id="envSky" aria-hidden="true"></div>
+      <div class="env__float">
+        <button class="mail" id="envSeal" type="button" aria-label="Abrir o convite">
+          <img class="mail__img" src="assets/envelope.png" alt="" draggable="false">
+          <span class="mail__seal" id="mailSeal"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="invite">
+
+    <!-- 1. CAPA DE REVISTA -->
+    <section class="cover" id="capa">
+      <div class="cover__photo" id="coverPhoto"></div>
+      <div class="cover__shade" aria-hidden="true"></div>
+      <h1 class="cover__mast"><span id="coverMast"></span></h1>
+      <p class="cover__class"><small id="coverClassLbl"></small><span id="coverClass"></span></p>
+      <div class="cover__issue"><span id="coverIssue"></span><ul id="coverLines"></ul></div>
+      <div class="cover__name">
+        <p class="cover__first" id="coverFirst"></p>
+        <p class="cover__last" id="coverLast"></p>
+        <p class="cover__invite" id="coverInvite"></p>
+      </div>
+    </section>
+
+    <!-- 2. CERIMÔNIA + EM RESUMO -->
+    <section class="sec sec--cream" id="cerimonia">
+      <div class="cover__ribbon" aria-hidden="true"></div>
+      <!-- foto da turma presa com clipe (troque em config.js → turma) -->
+      <figure class="turma" data-reveal>
+        <svg class="glance__clip" viewBox="0 0 24 60" aria-hidden="true"><path d="M7 14V8a5 5 0 0 1 10 0v40a8 8 0 0 1-16 0V16a3 3 0 0 1 6 0v28"/></svg>
+        <img class="turma__capelo" src="assets/capelo.png" alt="" aria-hidden="true" draggable="false">
+        <div class="turma__photo" id="turmaPhoto" data-lb-turma></div>
+        <figcaption class="turma__cap" id="turmaCap"></figcaption>
+      </figure>
+    </section>
+
+    <!-- contagem + galeria dividem um único fundo de papel, sem emenda -->
+    <div class="papel">
+    <!-- 3. CONTAGEM -->
+    <!-- contagem dentro de um rasgo no papel: azul de cima rasgado, papel texturizado embaixo -->
+    <section class="countdown rasgo" id="contagem">
+      <img class="rasgo__cima" src="assets/rasgo-cima.png" alt="" aria-hidden="true" draggable="false">
+      <div class="rasgo__meio">
+        <h2 class="caps-title" id="cdTitle" data-reveal></h2>
+        <p class="cd-sub" id="cdSub" data-reveal></p>
+        <div class="cd" id="cd" data-reveal>
+          <div class="cd__u"><b data-u="d">000</b><small>Dias</small></div><span class="cd__sep">:</span>
+          <div class="cd__u"><b data-u="h">00</b><small>Horas</small></div><span class="cd__sep">:</span>
+          <div class="cd__u"><b data-u="m">00</b><small>Minutos</small></div><span class="cd__sep">:</span>
+          <div class="cd__u"><b data-u="s">00</b><small>Segundos</small></div>
+        </div>
+      </div>
+      <img class="rasgo__baixo" src="assets/rasgo-baixo.png" alt="" aria-hidden="true" draggable="false">
+    </section>
+
+    <!-- 4. GALERIA -->
+    <section class="sec sec--white gallery" id="galeria">
+      <header class="gallery__head" data-reveal>
+        <p class="caps-title" id="gaLabel"></p>
+        <h2 class="display-title" id="gaTitle"></h2>
+      </header>
+      <div class="collage" id="collage"></div>
+      <p class="gallery__caption" id="gaCaption" data-reveal></p>
+    </section>
+    </div>
+
+    <!-- ROLETA DE FOTOS -->
+    <section class="wheel-sec" id="roleta">
+      <svg class="wheel" id="wheel" viewBox="0 0 100 125" role="img" aria-label="Roleta de fotos — arraste para girar"></svg>
+      <div class="wheel__hub">
+        <div class="wheel__text">
+          <p class="wheel__hint"><span aria-hidden="true">↻</span> <span id="whHint"></span></p>
+          <h2 class="wheel__title" id="whTitle"></h2>
+          <span class="wheel__line" aria-hidden="true"></span>
+          <p class="wheel__sub" id="whSub"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RECADO -->
+    <section class="sec sec--cream note" id="recado">
+      <div class="note__photo" id="notePhoto" data-reveal></div>
+      <p class="caps-title" id="noteLabel" data-reveal></p>
+      <h2 class="note__name" id="noteName" data-reveal></h2>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="note__text" id="noteText" data-reveal></p>
+      <p class="note__text" id="notePhrase" data-reveal></p>
+      <p class="note__text" id="noteBye" data-reveal></p>
+      <p class="note__sign" id="noteSign" data-reveal="sign"></p>
+    </section>
+
+    <!-- 6. LINHA DO TEMPO (carrossel de cards: 1º, 2º e 3º ano) -->
+    <section class="sec celebrate timeline" id="celebracao">
+      <p class="celebrate__pre" id="tlLabel" data-reveal></p>
+      <h2 class="celebrate__title" id="tlTitle" data-reveal></h2>
+      <ol class="tl-steps" id="tlSteps" data-reveal></ol>
+      <div class="tl-track" id="tlTrack" role="region" aria-label="Linha do tempo — arraste para o lado"></div>
+      <div class="tl-nav">
+        <button class="tl-arrow" id="tlPrev" type="button" aria-label="Foto anterior">‹</button>
+        <p class="tl-hint" id="tlHint"></p>
+        <button class="tl-arrow" id="tlNext" type="button" aria-label="Próxima foto">›</button>
+      </div>
+    </section>
+
+    <!-- 7. MURAL DE FOTOS (arraste para explorar) + foto final -->
+    <section class="sec sec--cream rsvp" id="rsvp">
+      <p class="caps-title" id="muLabel" data-reveal></p>
+      <h2 class="display-title" id="muTitle" data-reveal></h2>
+      <p class="mural-hint" id="muHint" data-reveal></p>
+      <div class="mural-view" id="muView" role="region" aria-label="Mural de fotos — arraste para explorar">
+        <div class="mural-board" id="muBoard"></div>
+      </div>
+      <div class="final" data-reveal>
+        <div class="rsvp__photo" id="finalPhoto"></div>
+        <p class="final__legenda" id="finalLegenda"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <button class="music" id="music" type="button" aria-pressed="false" aria-label="Ativar ou desativar a música" hidden>
+    <svg class="music__on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+    <svg class="music__off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+  </button>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" aria-hidden="true">
+    <button class="lb__x" id="lbX" type="button" aria-label="Fechar">×</button>
+    <button class="lb__nav lb__prev" id="lbPrev" type="button" aria-label="Anterior">‹</button>
+    <img id="lbImg" alt="">
+    <button class="lb__nav lb__next" id="lbNext" type="button" aria-label="Próxima">›</button>
+  </div>
+</body>
+</html>
